@@ -1,0 +1,19 @@
+HYPOTHESIS TEST RESULTS
+-----------------------
+Test: Independent T-Test
+
+Null Hypothesis (H0):
+There is no difference in total sales between high-priced and low-priced products.
+
+Alternative Hypothesis (H1):
+There is a significant difference in total sales between high-priced and low-priced products.
+
+T-statistic: 6.753679834326754
+P-value: 1.0306061044736891e-09
+
+Decision:
+Reject the Null Hypothesis
+
+Conclusion:
+The result is statistically significant (p < 0.05).
+Price has a strong impact on total sales.
